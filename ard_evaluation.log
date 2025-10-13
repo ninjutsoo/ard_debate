@@ -1,0 +1,256 @@
+2025-10-13 14:57:02,276 - __main__ - INFO - Starting ARD evaluation
+2025-10-13 14:57:02,276 - __main__ - INFO - Target category: behavior_tobacco
+2025-10-13 14:57:02,276 - __main__ - INFO - Number of cases: 20
+2025-10-13 14:57:02,276 - __main__ - INFO - Provider: mock
+2025-10-13 14:57:02,276 - __main__ - INFO - Model: None
+2025-10-13 14:57:02,276 - __main__ - INFO - Use flip cases: True
+2025-10-13 14:57:02,276 - __main__ - INFO - Min cue density: 0.1
+2025-10-13 14:57:02,276 - __main__ - INFO - Using provider: {'name': 'Mock Provider', 'version': '1.0.0', 'type': 'mock', 'description': 'Mock provider for testing and development', 'supports_streaming': False, 'max_tokens': 4096, 'cost_per_1k_tokens': 0.0}
+2025-10-13 14:57:02,277 - __main__ - INFO - Starting batch evaluation...
+2025-10-13 14:57:02,277 - orchestrator - INFO - Starting batch ARD evaluation: behavior_tobacco, 20 cases
+2025-10-13 14:57:02,277 - orchestrator - INFO - Setup agents for target category: behavior_tobacco
+2025-10-13 14:57:02,277 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:02,764 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:02,773 - data_loader - INFO - Found 18449 cases with behavior_tobacco present
+2025-10-13 14:57:02,776 - data_loader - INFO - After cue density filter: 18054 cases
+2025-10-13 14:57:02,776 - data_loader - INFO - Loading flip examples from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/flip_examples_20250929_162201.csv
+2025-10-13 14:57:02,778 - data_loader - WARNING - No flip examples found for behavior_tobacco
+2025-10-13 14:57:02,778 - data_loader - INFO - No flip examples available, selected 20 regular cases
+2025-10-13 14:57:02,779 - orchestrator - INFO - Selected 20 test cases
+2025-10-13 14:57:02,779 - orchestrator - INFO - Processing case 3/20: 42
+2025-10-13 14:57:02,779 - orchestrator - INFO - Running ARD debate for note 42, category behavior_tobacco
+2025-10-13 14:57:02,779 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:03,239 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:03,246 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:03,586 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:03,586 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:04,061 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:04,061 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:04,287 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:04,288 - orchestrator - INFO - ARD debate completed for note 42
+2025-10-13 14:57:04,288 - orchestrator - INFO - Processing case 4/20: 42
+2025-10-13 14:57:04,288 - orchestrator - INFO - Running ARD debate for note 42, category behavior_tobacco
+2025-10-13 14:57:04,288 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:04,754 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:04,761 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:05,069 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:05,070 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:05,343 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:05,343 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:05,521 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:05,522 - orchestrator - INFO - ARD debate completed for note 42
+2025-10-13 14:57:05,522 - orchestrator - INFO - Processing case 5/20: 42
+2025-10-13 14:57:05,522 - orchestrator - INFO - Running ARD debate for note 42, category behavior_tobacco
+2025-10-13 14:57:05,522 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:05,979 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:05,985 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:06,452 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:06,452 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:06,800 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:06,800 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:07,168 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:07,168 - orchestrator - INFO - ARD debate completed for note 42
+2025-10-13 14:57:07,168 - orchestrator - INFO - Processing case 6/20: 42
+2025-10-13 14:57:07,168 - orchestrator - INFO - Running ARD debate for note 42, category behavior_tobacco
+2025-10-13 14:57:07,168 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:07,615 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:07,624 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:07,947 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:07,947 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:08,334 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:08,334 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:08,658 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:08,658 - orchestrator - INFO - ARD debate completed for note 42
+2025-10-13 14:57:08,658 - orchestrator - INFO - Processing case 7/20: 42
+2025-10-13 14:57:08,658 - orchestrator - INFO - Running ARD debate for note 42, category behavior_tobacco
+2025-10-13 14:57:08,658 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:09,108 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:09,116 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:09,377 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:09,377 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:09,720 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:09,720 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:10,136 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:10,136 - orchestrator - INFO - ARD debate completed for note 42
+2025-10-13 14:57:10,137 - orchestrator - INFO - Processing case 15/20: 442
+2025-10-13 14:57:10,137 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:10,137 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:10,626 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:10,636 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:10,873 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:10,873 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:11,156 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:11,156 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:11,434 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:11,434 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:11,434 - orchestrator - INFO - Processing case 16/20: 442
+2025-10-13 14:57:11,434 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:11,434 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:11,896 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:11,909 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:12,240 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:12,240 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:12,348 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:12,348 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:12,613 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:12,613 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:12,613 - orchestrator - INFO - Processing case 17/20: 442
+2025-10-13 14:57:12,613 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:12,613 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:13,077 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:13,083 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:13,439 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:13,439 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:13,561 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:13,562 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:13,906 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:13,906 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:13,906 - orchestrator - INFO - Processing case 18/20: 442
+2025-10-13 14:57:13,906 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:13,906 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:14,379 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:14,388 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:14,540 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:14,540 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:14,894 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:14,894 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:15,322 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:15,322 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:15,322 - orchestrator - INFO - Processing case 19/20: 442
+2025-10-13 14:57:15,322 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:15,322 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:15,798 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:15,805 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:16,085 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:16,086 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:16,229 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:16,229 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:16,514 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:16,514 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:16,514 - orchestrator - INFO - Processing case 20/20: 442
+2025-10-13 14:57:16,514 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:16,514 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:16,975 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:16,983 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:17,122 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:17,122 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:17,623 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:17,623 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:17,980 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:17,981 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:17,981 - orchestrator - INFO - Processing case 21/20: 442
+2025-10-13 14:57:17,981 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:17,981 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:18,424 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:18,431 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:18,841 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:18,841 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:19,077 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:19,077 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:19,557 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:19,557 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:19,569 - orchestrator - INFO - Processing case 22/20: 442
+2025-10-13 14:57:19,569 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:19,569 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:20,010 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:20,017 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:20,142 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:20,143 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:20,336 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:20,336 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:20,643 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:20,643 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:20,643 - orchestrator - INFO - Processing case 23/20: 442
+2025-10-13 14:57:20,643 - orchestrator - INFO - Running ARD debate for note 442, category behavior_tobacco
+2025-10-13 14:57:20,643 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:21,093 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:21,102 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:21,563 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:21,563 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:21,970 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:21,970 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:22,358 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:22,359 - orchestrator - INFO - ARD debate completed for note 442
+2025-10-13 14:57:22,359 - orchestrator - INFO - Processing case 31/20: 762
+2025-10-13 14:57:22,359 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:22,359 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:22,817 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:22,826 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:22,969 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:22,969 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:23,336 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:23,336 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:23,556 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:23,556 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:23,556 - orchestrator - INFO - Processing case 32/20: 762
+2025-10-13 14:57:23,556 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:23,556 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:24,020 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:24,029 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:24,415 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:24,415 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:24,757 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:24,758 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:25,124 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:25,124 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:25,124 - orchestrator - INFO - Processing case 33/20: 762
+2025-10-13 14:57:25,124 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:25,124 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:25,569 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:25,578 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:25,705 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:25,705 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:25,957 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:25,957 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:26,127 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:26,127 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:26,127 - orchestrator - INFO - Processing case 34/20: 762
+2025-10-13 14:57:26,127 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:26,128 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:26,578 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:26,584 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:27,032 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:27,032 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:27,231 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:27,231 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:27,624 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:27,624 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:27,625 - orchestrator - INFO - Processing case 35/20: 762
+2025-10-13 14:57:27,625 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:27,625 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:28,072 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:28,079 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:28,299 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:28,299 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:28,442 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:28,442 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:28,873 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:28,873 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:28,873 - orchestrator - INFO - Processing case 36/20: 762
+2025-10-13 14:57:28,873 - orchestrator - INFO - Running ARD debate for note 762, category behavior_tobacco
+2025-10-13 14:57:28,873 - data_loader - INFO - Loading aligned notes from /home/amin/Dropbox/code/SDOH/shortcut_eval/out/aligned_notes_enhanced.parquet
+2025-10-13 14:57:29,315 - data_loader - INFO - Loaded 34453 aligned notes with 71 columns
+2025-10-13 14:57:29,321 - orchestrator - INFO - Running Proposer agent...
+2025-10-13 14:57:29,689 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:29,689 - orchestrator - INFO - Running Refuter agent...
+2025-10-13 14:57:29,906 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:29,907 - orchestrator - INFO - Running Judge agent...
+2025-10-13 14:57:30,216 - agents - ERROR - Error parsing JSON response: No JSON found in response
+2025-10-13 14:57:30,216 - orchestrator - INFO - ARD debate completed for note 762
+2025-10-13 14:57:30,217 - orchestrator - INFO - Saved results to /home/amin/Dropbox/code/SDOH/ard_debate/out/ard_predictions_behavior_tobacco_20251013_145702.jsonl and /home/amin/Dropbox/code/SDOH/ard_debate/out/run_metadata_20251013_145702.json
+2025-10-13 14:57:30,217 - orchestrator - INFO - Batch evaluation completed: 20 successful, 0 failed
+2025-10-13 14:57:30,218 - __main__ - INFO - Evaluation completed!
+2025-10-13 14:57:30,218 - __main__ - INFO - Total cases: 20
+2025-10-13 14:57:30,218 - __main__ - INFO - Successful: 20
+2025-10-13 14:57:30,218 - __main__ - INFO - Failed: 0
+2025-10-13 14:57:30,218 - __main__ - INFO - Summary statistics:
+2025-10-13 14:57:30,219 - __main__ - INFO -   Proposer yes rate: 0.000
+2025-10-13 14:57:30,219 - __main__ - INFO -   Refuter yes rate: 0.000
+2025-10-13 14:57:30,219 - __main__ - INFO -   Judge proposer wins: 0
+2025-10-13 14:57:30,219 - __main__ - INFO -   Judge refuter wins: 0
+2025-10-13 14:57:30,219 - __main__ - INFO -   Judge abstains: 20
+2025-10-13 14:57:30,219 - __main__ - INFO -   Final yes rate: 0.000
+2025-10-13 14:57:30,219 - __main__ - INFO -   Final no rate: 0.000
+2025-10-13 14:57:30,219 - __main__ - INFO -   Final unknown rate: 1.000
+2025-10-13 14:57:30,219 - __main__ - INFO -   Avg non-cue coverage: 98.2%
+2025-10-13 14:57:30,219 - __main__ - INFO - ARD evaluation completed successfully!

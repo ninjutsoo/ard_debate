@@ -1,0 +1,17 @@
+# Cursor Rules — ard_debate scope
+
+Scope
+
+- Apply these rules only to `ard_debate/**`.
+
+Core Rules (concise)
+
+- Use local Hugging Face models first; only download if allowed. See actionplan.md: Engineering Conventions → Providers.
+- Validate inputs/outputs and enforce non‑cue constraints. On unresolved failures, append to `ard_debate/errors.txt`. See actionplan.md: Engineering Conventions → Validation/Logging.
+- Keep outputs under `ard_debate/out/` with timestamps; avoid overwriting. See actionplan.md: Outputs.
+- Delete ad‑hoc tester files after use; prefer `ard_debate/tmp/` for temps. See actionplan.md: Ephemeral testers.
+- Keep new modules under `ard_debate/src/` with small, typed functions and concise docstrings. See actionplan.md: Structure/Style.
+- Keep token usage modest and avoid PHI in logs.
+- **README Maintenance**: Always update `ard_debate/README.md` with current project status, what's been accomplished, and next steps. Keep it concise and easy to understand for people viewing the project. Update as the project progresses.
+
+When in doubt, defer to actionplan.md for details.

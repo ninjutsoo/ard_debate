@@ -1,0 +1,16 @@
+{
+  "run_id": "20251013_145557",
+  "timestamp": "2025-10-13T14:56:00.083373",
+  "target_category": "behavior_tobacco",
+  "total_cases": 5,
+  "successful_cases": 0,
+  "failed_cases": 5,
+  "summary_stats": {
+    "error": "No successful results to analyze"
+  },
+  "provider_info": {
+    "provider": "mock",
+    "model": "test_mock",
+    "call_count": 0
+  }
+}

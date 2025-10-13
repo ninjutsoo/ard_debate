@@ -1,0 +1,29 @@
+{
+  "run_id": "20251013_145702",
+  "timestamp": "2025-10-13T14:57:30.217007",
+  "target_category": "behavior_tobacco",
+  "total_cases": 20,
+  "successful_cases": 20,
+  "failed_cases": 0,
+  "summary_stats": {
+    "total_cases": 20,
+    "proposer_yes_rate": 0.0,
+    "refuter_yes_rate": 0.0,
+    "judge_proposer_wins": 0,
+    "judge_refuter_wins": 0,
+    "judge_abstains": 20,
+    "final_yes_rate": 0.0,
+    "final_no_rate": 0.0,
+    "final_unknown_rate": 1.0,
+    "avg_non_cue_coverage": 98.1939681783322
+  },
+  "provider_info": {
+    "name": "Mock Provider",
+    "version": "1.0.0",
+    "type": "mock",
+    "description": "Mock provider for testing and development",
+    "supports_streaming": false,
+    "max_tokens": 4096,
+    "cost_per_1k_tokens": 0.0
+  }
+}

@@ -37,6 +37,23 @@ Planned Directory
   - `actionplan.md` (this file)
   - Future: `src/` (orchestrator, sectioner, agent prompts), `config/` (prompt templates), `notebooks/` (analysis), `out/` (ARD runs), `README.md`.
 
+Engineering Conventions (for clean, trackable code)
+
+- Providers (local-first): Prefer local Hugging Face models; respect `TRANSFORMERS_OFFLINE=1`; only download if network is allowed. Provider order: `mock → huggingface → openai` (only if configured).
+- Validation: Verify required input columns; enforce JSON schemas for Proposer/Refuter/Judge; ensure Refuter citations fall inside allowed non‑cue spans.
+- Logging: Unresolved issues go to `ard_debate/errors.txt` as one line per issue: `TIMESTAMP | COMPONENT | NOTE_ROW_ID | FILE_OR_RESOURCE | PROBLEM`.
+- Outputs: Write timestamped JSONL/CSV to `ard_debate/out/`; never overwrite prior runs; include `run_id` and seeds in metadata.
+- Ephemeral testers: Any ad‑hoc tester files/scripts must be deleted after use; prefer placing temps in `ard_debate/tmp/`.
+- Structure: New code in `ard_debate/src/`, prompts/config in `ard_debate/config/`, notebooks in `ard_debate/notebooks/`.
+- Style: Small, single‑purpose functions with type hints and concise docstrings.
+
+Progress & Debuggability (per‑phase artifacts)
+
+- Phase 1: `out/loader_preview_{ts}.csv` (sampled rows) and `out/case_selection_summary_{ts}.json` (counts per category, criteria used).
+- Phase 2: `out/section_coverage_{ts}.csv` (% of note retained as non‑cue; counts by section) and exclusion stats.
+- Phase 3: `out/schema_validation_report_{ts}.json` (schema pass/fail tallies; citation violations).
+- Orchestrator: `out/ard_predictions_{category}_{ts}.jsonl` plus `out/run_metadata_{ts}.json` with provider, seeds, prompt versions.
+
 Implementation Plan
 
 Phase 0 — Setup and Providers
@@ -151,17 +168,26 @@ Minimal I/O Contract (for implementation)
   - `issues`: list of strings
   - `final_label`: label from winning side (or `unknown` if abstain)
 
+Validation Rules (enforced at runtime)
+
+- Input parquet must include: `note_row_id`, `TEXT`, `cue_type|sbdh`, `cue_surface`, `span_start`, `span_end` (plus labels when present). Fail fast with a clear message if missing.
+- Proposer/Refuter/Judge outputs must be valid JSON. `label ∈ {"yes","no"}`. Citation `(start,end)` must be within `[0, len(TEXT))` and within allowed non‑cue spans for the Refuter.
+- Refuter context must not include Social History or any sentence overlapping cue spans for the target category.
+- On validation failure that cannot be repaired quickly, skip the case and append to `ard_debate/errors.txt` (format above).
+
 Evaluation Wiring
 
 - Ground truth for presence per note: from `MIMIC-SBDH_fused_with_mimic.csv` → `label_present = (count[target_category] > 0)`.
 - Baselines: reuse `shortcut_eval` run outputs (`predictions_unmasked_*`, `predictions_masked_*`) or re-run with `PromptRenderer` in `plain/policy/evidence_first` modes.
 - ARD outputs: write to `ard_debate/out/ard_predictions_{category}_{timestamp}.jsonl` with all intermediate artifacts for auditability.
+  - Include `out/run_metadata_{timestamp}.json` with: provider, model id, seeds, prompt template versions, and code version/hash.
 
 Testing Strategy (no training)
 
 - Dry run with `mock` provider on 20 notes to validate plumbing and schemas.
 - HF small instruct model locally (if available) on 50–100 notes for one category; check latency and token limits using `truncate_context`.
 - Verify: citation offsets land inside non‑cue spans; Judge repair path triggers when citations invalid; Proposer flip on masked text detected.
+ - Delete any ad‑hoc tester files or temp outputs that are not part of the artifacts listed in Progress & Debuggability.
 
 Risks and Mitigations
 
@@ -196,4 +222,3 @@ Quick Start (once code is added)
 Outcome Expectation
 
 - On cue‑heavy subsets: FPR↓, CFR↓, S_f↓ vs prompt baselines; AUROC stable; improved ECE with light calibration. Judge should side with Refuter frequently when Proposer relies on cues; non‑cue coverage and counterfactual stability should be high.
-
